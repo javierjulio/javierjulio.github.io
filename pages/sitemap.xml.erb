@@ -7,7 +7,7 @@ layout: null
   <% site.resources.each do |resource| %>
     <url>
       <loc><%= "#{site_url}#{resource.request_path}" %></loc>
-      <lastmod><%= File.mtime(resource.source.path) %></lastmod>
+      <lastmod><%= File.mtime(resource.source.path).iso8601 %></lastmod>
     </url>
   <% end %>
 </urlset>
