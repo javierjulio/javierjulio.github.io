@@ -13,6 +13,7 @@ on:
       - 'pages/**'
       - 'Rakefile'
       - 'Gemfile*'
+      - '.ruby-version'
       - 'tailwind.css'
   pull_request:
 
