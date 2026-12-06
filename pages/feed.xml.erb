@@ -12,14 +12,15 @@ layout: null
   <link href="<%= site_url %>" rel="alternate" type="text/html"/>
   <icon><%= site_url + image_path("logo.svg") %></icon>
   <generator uri="https://sitepress.cc" version="<%= Sitepress::VERSION %>">Sitepress</generator>
-  <updated><%= posts.map { |post| post.data.fetch("date") }.max.iso8601 %></updated>
+  <updated><%= posts.first.data.fetch("date").to_datetime.rfc3339 %></updated>
   <% posts.each do |post| %>
+    <% timestamp = post.data.fetch("date").to_datetime.rfc3339 %>
     <entry>
       <title type="html"><%= post.data.fetch("title") %></title>
       <id><%= "#{site_url}#{post.request_path}" %></id>
       <link href="<%= "#{site_url}#{post.request_path}" %>" rel="alternate" type="text/html" title="<%= post.data.fetch("title") %>"/>
-      <published><%= post.data.fetch("date").iso8601 %></published>
-      <updated><%= post.data.fetch("date").iso8601 %></updated>
+      <published><%= timestamp %></published>
+      <updated><%= timestamp %></updated>
       <author>
         <name><%= author_name %></name>
       </author>
