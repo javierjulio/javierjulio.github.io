@@ -5,8 +5,11 @@ layout: null
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <% site.resources.each do |resource| %>
+    <% next unless resource.format == :html %>
+    <% path = resource.request_path %>
+    <% next if path == "/404" || path.start_with?("/assets/", "/presentations/") %>
     <url>
-      <loc><%= "#{site_url}#{resource.request_path}" %></loc>
+      <loc><%= "#{site_url}#{path}" %></loc>
       <lastmod><%= File.mtime(resource.source.path).iso8601 %></lastmod>
     </url>
   <% end %>
