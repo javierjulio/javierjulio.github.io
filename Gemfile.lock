@@ -104,7 +104,7 @@ GEM
     herb (0.12.0)
     herb (0.12.0-arm64-darwin)
     herb (0.12.0-x86_64-linux-gnu)
-    html-proofer (5.2.3)
+    html-proofer (5.2.4)
       addressable (~> 2.3)
       async (~> 2.1)
       benchmark (~> 0.5)
@@ -146,21 +146,17 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1222)
-    mini_portile2 (2.8.9)
+    mime-types-data (3.2026.1229)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    nokogiri (1.20.0)
-      mini_portile2 (~> 2.8.2)
-      racc (~> 1.4)
     nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
     openssl (4.1.0)
     parallel (2.3.1)
-    pdf-reader (2.17.0)
+    pdf-reader (2.18.0)
       Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
@@ -219,7 +215,7 @@ GEM
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
-    rbs (4.4.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
@@ -272,7 +268,7 @@ GEM
     uri (1.1.4)
     useragent (0.16.11)
     yell (2.2.2)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   arm64-darwin-24
